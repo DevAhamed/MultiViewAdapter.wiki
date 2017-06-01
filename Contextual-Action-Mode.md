@@ -1,0 +1,3 @@
+![MultiViewAdapter](https://raw.githubusercontent.com/DevAhamed/MultiViewAdapter/master/images/contexual-action-mode.gif)
+
+The library provides an utility class to support the action mode for the recyclerview. Call ``startActionMode()`` and ``stopActionMode()`` on adapter object. Once the action mode is started inside the viewholder you can call ``isInActionMode()`` to check whether the adapter is in action mode.****

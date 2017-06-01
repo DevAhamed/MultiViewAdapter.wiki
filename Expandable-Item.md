@@ -1,0 +1,1 @@
+To expand/collapse an item in the adapter just call ``toggleItemExpansion()`` inside the view holder. Now in ``onBind()`` method, call ``isItemExpanded()`` to get whether the item is expanded or not. Based on the boolean value you can do further binding operation. No other configuration is needed.

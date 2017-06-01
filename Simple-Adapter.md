@@ -1,5 +1,3 @@
-## Simple Adapter
-
 Creating an adapter is as simple as that using MultiViewAdapter. Let us display list of cars. No fuss. Here is the entire code.
 
 **1. Create CarBinder class** 
@@ -28,7 +26,7 @@ class CarBinder extends ItemBinder<CarModel, CarBinder.CarViewHolder> {
 }
 ```
 
-**1. Create adapter in your activity/fragment** 
+**2. Create adapter in your activity/fragment** 
 
  
 ```java

@@ -9,6 +9,7 @@ The minimum API level supported by this library is API 9.
 dependencies {
 	// ... other dependencies here
     compile 'com.github.devahamed:multi-view-adapter:X.Y.Z'
+    compile 'com.github.devahamed:multi-view-adapter-databinding:X.Y.Z' //For databinding
 }
 ```
 

@@ -1,10 +1,10 @@
 ![MultiViewAdapter](https://raw.githubusercontent.com/DevAhamed/MultiViewAdapter/master/images/MultiViewAdapter-Article-1.jpg)
 
-##MultiViewAdapter - What?
+## MultiViewAdapter - What?
 
 MultiViewAdapter is an utility library which is written in java targeting towards android developer who write adapters for RecyclerView with multiple view support.
 
-##Why this library?
+## Why this library?
 
 RecyclerView is an important widget in the Android framework and a large percentage of the Android apps out there use it. It’s a powerful tool that covers many generic use-cases. However, because of this flexibility, there’s a bit of work involved to create an adapter.
 

@@ -1,3 +1,5 @@
+![](https://github.com/DevAhamed/MultiViewAdapter/blob/master/images/File-Template-Cover.png)
+
 There are three file templates available
 
 1. Adapter template
@@ -13,3 +15,5 @@ In windows : {ANDROID_STUDIO_LOCATION}/plugins/android/lib/templates/other/
 <br/>In mac : /Applications/Android Studio.app/Contents/plugins/android/lib/templates/other/
 
 3. Restart the android studio - Now you will see the following option in File->New menu.
+
+![](https://github.com/DevAhamed/MultiViewAdapter/blob/master/images/File-Template-Menu.png)
